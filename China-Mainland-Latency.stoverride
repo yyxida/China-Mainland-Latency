@@ -1,0 +1,76 @@
+name: China Mainland Latency
+desc: 中国大陆网站 HTTPS 延迟检测
+
+tiles:
+  - name: Baidu-Latency
+    title: 百度
+    icon: https://www.baidu.com/favicon.ico
+    collapsed: true
+    url: https://www.baidu.com
+  - name: Tencent-Latency
+    title: 腾讯
+    icon: https://www.qq.com/favicon.ico
+    collapsed: true
+    url: https://www.qq.com
+  - name: Taobao-Latency
+    title: 淘宝
+    icon: https://www.taobao.com/favicon.ico
+    collapsed: true
+    url: https://www.taobao.com
+  - name: JD-Latency
+    title: 京东
+    icon: https://www.jd.com/favicon.ico
+    collapsed: true
+    url: https://www.jd.com
+  - name: Bilibili-Latency
+    title: 哔哩哔哩
+    icon: https://www.bilibili.com/favicon.ico
+    collapsed: true
+    url: https://www.bilibili.com
+  - name: Netease-Latency
+    title: 网易
+    icon: https://www.163.com/favicon.ico
+    collapsed: true
+    url: https://www.163.com
+  - name: Xiaomi-Latency
+    title: 小米
+    icon: https://www.mi.com/favicon.ico
+    collapsed: true
+    url: https://www.mi.com
+  - name: China-Telecom-Latency
+    title: 中国电信
+    icon: https://www.189.cn/favicon.ico
+    collapsed: true
+    url: https://www.189.cn
+  - name: China-Unicom-Latency
+    title: 中国联通
+    icon: https://www.10010.com/favicon.ico
+    collapsed: true
+    url: https://www.10010.com
+  - name: China-Mobile-Latency
+    title: 中国移动
+    icon: https://www.10086.cn/favicon.ico
+    collapsed: true
+    url: https://www.10086.cn
+
+script-providers:
+  Baidu-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/baidu.js
+  Tencent-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/tencent.js
+  Taobao-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/taobao.js
+  JD-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/jd.js
+  Bilibili-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/bilibili.js
+  Netease-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/netease.js
+  Xiaomi-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/xiaomi.js
+  China-Telecom-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/china-telecom.js
+  China-Unicom-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/china-unicom.js
+  China-Mobile-Latency:
+    url: https://fastly.jsdelivr.net/gh/YOUR_USER/YOUR_REPO@main/script/china-mobile.js
